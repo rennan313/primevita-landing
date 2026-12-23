@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrimeVita · Um paciente. A equipe inteira em volta dele.</title>
+<meta name="description" content="Médico, nutricionista e educador físico no mesmo prontuário, com a Amora, a IA clínica da PrimeVita.">
+<meta name="theme-color" content="#2B303A">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<!-- NAV em pílula (Aerra) -->
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#topo" aria-label="PrimeVita, início"><img src="assets/brand/primevita-logo.svg" alt="PrimeVita Medical Technology"></a>
+  <nav class="nav__links" aria-label="Principal">
+    <a href="#plataforma">Plataforma</a>
+    <a href="#amora">Amora</a>
+    <a href="#planos">Planos</a>
+    <a href="#seguranca">Segurança</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERÓI -->
+<section class="hero" id="topo" aria-labelledby="hero-t">
+  <div class="hero__stage" id="stage">
+    <img class="hero__plate" src="assets/img/hero-equipe.jpg" alt="" aria-hidden="true">
+    <div class="hero__glow" id="glow" aria-hidden="true"></div>
+    <svg class="hero__word" id="word" viewBox="-20 -20 1900 260" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+    <img class="hero__people" src="assets/img/hero-pessoas.png" alt="Médico, nutricionista e educador físico da PrimeVita sorrindo em volta de um paciente">
+  </div>
+  <div class="hero__veil" aria-hidden="true"></div>
+
+  <div class="hero__copy">
+    <h1 id="hero-t" class="hero__title"><span>Um paciente.</span><span>A equipe inteira</span><span>em volta dele.</span></h1>
+    <p class="hero__lead">Médico, nutricionista e educador físico no mesmo prontuário, com a Amora, nossa IA clínica, organizando cada atendimento.</p>
+    <ul class="hero__pillars">
+      <li><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20c.6-3.8 3.3-6 7-6s6.4 2.2 7 6"/><path d="M12 14v3m-1.5-1.5h3"/></svg></span>Acompanhamento<br>médico</li>
+      <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M7 3v7a2 2 0 0 0 2 2v9M11 3v7a2 2 0 0 1-2 2M9 3v6"/><path d="M16.5 21V3c2 1.5 3 4 3 7s-1 4-3 4"/></svg></span>Plano<br>alimentar</li>
+      <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/></svg></span>Treino<br>personalizado</li>
+      <li class="is-amora" id="amoraPilar"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.6L12 15l-1.8-4.4L5.5 9l4.7-1.4z"/><path d="M18 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span>Amora<br>IA clínica</li>
+    </ul>
+    <p class="hero__tag"><i></i>Tecnologia a serviço de mais vida</p>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- PLATAFORMA: atributos (Aerra) + o painel do dia -->
+<section class="sec plat" id="plataforma" aria-labelledby="plat-t">
+  <div class="wrap">
+    <p class="kicker"><i></i>A plataforma</p>
+    <h2 id="plat-t" class="h2 reveal">O consultório inteiro<br>numa tela só.</h2>
+    <div class="plat__grid">
+      <ul class="attrs">
+        <li class="reveal"><span class="attrs__ico"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 16h5"/></svg></span><h3>Prontuário com a Amora</h3><p>Atendimento por vídeo ou presencial. A Amora escreve o rascunho, você revisa e aprova.</p></li>
+        <li class="reveal"><span class="attrs__ico"><svg viewBox="0 0 24 24"><path d="M9 4h6v3H9z"/><path d="M7 5H5v16h14V5h-2"/><path d="M9 12h6M9 16h4"/></svg></span><h3>Prescrições e condutas</h3><p>Receitas, pedidos de exame e planos alimentares assinados, com QR de validação e entrega no app.</p></li>
+        <li class="reveal"><span class="attrs__ico"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><h3>Agenda do dia</h3><p>Presencial ou por vídeo, com bloqueio de horários, remarcação e lembretes automáticos para o paciente.</p></li>
+        <li class="reveal"><span class="attrs__ico"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span><h3>App do paciente</h3><p>Home, consultas, check-in, evolução e perfil. O paciente ativa pelo convite e entra com Face ID.</p></li>
+      </ul>
+
+      <div class="casa"><div class="espia espia--curta" id="espiaPlat" aria-hidden="true"><canvas width="432" height="380"></canvas></div>
+      <div class="painel reveal" aria-label="Exemplo do painel PrimeVita">
+        <div class="painel__top">
+          <div><small>Dashboard</small><b>Sexta-feira, 18 de dezembro</b></div>
+          <span class="painel__user"><img src="assets/brand/primevita-simbolo.svg" alt="">Dr. Roberto Silva</span>
+        </div>
+        <ul class="kpis">
+          <li><small>Total de pacientes</small><b data-conta="8">0</b></li>
+          <li><small>Atendimentos este mês</small><b data-conta="7">0</b></li>
+          <li><small>Adesão média</small><b data-conta="76" data-suf="%">0</b></li>
+          <li><small>Profissionais ativos</small><b data-conta="8">0</b></li>
+        </ul>
+        <div class="agenda">
+          <div class="agenda__h"><b>Agenda de hoje</b><a href="#contato">Ver agenda</a></div>
+          <ol class="agenda__list" id="agenda">
+            <li><time>08:00</time><span class="av">CS</span><b>Carla Souza</b><em class="pill pill--ok">Concluído</em></li>
+            <li><time>09:00</time><span class="av">RS</span><b>Rafael Souza</b><em class="pill pill--ok2">Confirmado</em></li>
+            <li class="agora"><time>10:30</time><span class="av">LF</span><b>Luciana Ferreira</b><em class="pill pill--info">Em andamento</em></li>
+            <li><time>11:30</time><span class="av">BL</span><b>Beatriz Lima</b><em class="pill pill--aten">Agendado</em></li>
+            <li><time>14:00</time><span class="av">JA</span><b>João Alberto</b><em class="pill pill--lilas">Retorno</em></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- AMORA: o atendimento em 5 passos e a evolução SOAP (Figma 10A–10G) -->
+<section class="sec amora" id="amora" aria-labelledby="am-t">
+  <div class="wrap">
+    <div class="amora__cena">
+    <div class="amora__top">
+      <div>
+        <p class="kicker kicker--amora"><i></i>Amora · IA clínica</p>
+        <h2 id="am-t" class="h2 reveal">Você conversa com o paciente.<br>A Amora escreve a evolução.</h2>
+      </div>
+      <p class="lead reveal">Ela transcreve a consulta, por vídeo ou presencial, monta a evolução no formato SOAP e mostra de onde tirou cada trecho. Nada entra no prontuário sem a sua aprovação.</p>
+    </div>
+
+    <ol class="passos reveal" id="passos" aria-label="As etapas do atendimento">
+      <li data-p="0"><span>1</span>Preparar</li>
+      <li data-p="1"><span>2</span>Atender</li>
+      <li data-p="2"><span>3</span>Revisar com a Amora</li>
+      <li data-p="3"><span>4</span>Condutas</li>
+      <li data-p="4"><span>5</span>Concluir</li>
+    </ol>
+
+      <!-- A AMORA: uniforme PrimeVita e 12 movimentos em vídeo (Veo 3.1 Lite), que começam e terminam na mesma pose; sem falas: os gestos agem no prontuário (ETAPAS em app.js) -->
+      <div class="mascote" id="mascote" data-pose="ola">
+        <button type="button" class="mascote__corpo" id="amoraCorpo" aria-label="Amora: avançar para a próxima etapa do atendimento"><span class="mascote__poses" id="amoraPoses"><img src="assets/video/amora/base.jpg" alt="" class="mascote__base" draggable="false"><video data-mov="parada" src="assets/video/amora/parada.mp4" muted playsinline preload="none" loop disablepictureinpicture tabindex="-1"></video><video data-mov="ola" src="assets/video/amora/ola.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video data-mov="lendo" src="assets/video/amora/lendo.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video data-mov="ouvindo" src="assets/video/amora/ouvindo.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video data-mov="explicando" src="assets/video/amora/explicando.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video data-mov="pensando" src="assets/video/amora/pensando.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video data-mov="feliz" src="assets/video/amora/feliz.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video data-mov="riso" src="assets/video/amora/riso.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video data-mov="surpresa" src="assets/video/amora/surpresa.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video data-mov="oculos" src="assets/video/amora/oculos.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video data-mov="olhar" src="assets/video/amora/olhar.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video data-mov="isso" src="assets/video/amora/isso.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video></span></button>
+      </div>
+    </div>
+
+    <div class="soap reveal" aria-label="Exemplo de atendimento revisado com a Amora">
+      <div class="soap__h">
+        <span class="av av--lg">MC</span>
+        <div><b>Mariana Costa</b><small>Vídeo chamada · Hoje, 14:02</small></div>
+        <span class="consent"><i></i>Gravação ativa · consentimento de 12/11/2026</span>
+        <em class="pill pill--aten" id="soapEstado">Rascunho · não assinado</em>
+      </div>
+      <div class="soap__grid">
+        <div class="soap__evol">
+          <p class="soap__tit">Evolução (SOAP)</p>
+          <div class="soap__bloco"><b>S — Subjetivo</b><p>Paciente relata cansaço persistente nas últimas semanas e dificuldade de concentração. Refere <mark data-f="0">sono de aproximadamente 6 horas por noite</mark>, com sensação de não descanso ao acordar.</p></div>
+          <div class="soap__bloco"><b>O — Objetivo</b><p>Paciente alerta, orientada, em bom estado geral. <mark>PA 118/76 mmHg</mark>, FC 72 bpm, IMC 24,8 kg/m². Exame físico sem alterações relevantes.</p></div>
+          <div class="soap__bloco"><b>A — Avaliação</b><p>Quadro compatível com <mark data-f="1">fadiga, possivelmente relacionada à privação de sono e estresse</mark>. Investigar causas clínicas associadas, como disfunção tireoidiana.</p></div>
+          <div class="soap__bloco"><b>P — Plano</b><p>Solicitar exames laboratoriais, incluindo TSH, hemograma e vitamina D. Orientar higiene do sono. <mark data-f="2">Agendar retorno em 30 dias</mark>.</p></div>
+        </div>
+        <aside class="soap__amora">
+          <p class="soap__tit soap__tit--amora"><span class="mini" aria-hidden="true"><canvas id="amoraMini" width="180" height="180"></canvas></span><span class="mini__txt">Amora</span></p>
+          <p class="soap__sub">Fontes</p>
+          <ul class="fontes">
+            <li data-f="0"><time>08:12</time>“tenho dormido umas 6 horas”</li>
+            <li data-f="1"><time>09:03</time>“estou me sentindo bem mais cansada”</li>
+            <li data-f="2"><time>09:27</time>“anda difícil me concentrar no trabalho”</li>
+          </ul>
+          <p class="soap__sub">Sugestões</p>
+          <ul class="sugs" id="sugs">
+            <li><span>Pedir TSH</span><button type="button" class="sug-ok">Aceitar</button><button type="button" class="sug-no" aria-label="Ignorar">✕</button></li>
+            <li><span>Retorno em 30 dias</span><button type="button" class="sug-ok">Aceitar</button><button type="button" class="sug-no" aria-label="Ignorar">✕</button></li>
+          </ul>
+        </aside>
+      </div>
+      <div class="soap__f">
+        <span class="soap__nota">Créditos da Amora acabaram? A transcrição fica salva e você termina à mão. Nada se perde.</span>
+        <button class="btn-amora" type="button" id="soapAprovar">Aprovar evolução</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FRASE LONGA sobre a foto (Aerra) -->
+<section class="frase" aria-label="Como a PrimeVita funciona">
+  <img class="frase__img" src="assets/img/consulta.jpg" alt="Médica explica o plano a um paciente, com o prontuário PrimeVita no notebook">
+  <div class="frase__veu"></div>
+  <div class="frase__txt">
+    <p class="kicker kicker--claro"><i></i>Cuidado contínuo</p>
+    <p class="frase__p" id="frase">Cada conduta, plano alimentar e treino fica no mesmo lugar. A equipe vê a mesma história, a Amora organiza o prontuário e o paciente sabe exatamente o que fazer até o próximo encontro.</p>
+  </div>
+</section>
+
+<!-- CUIDADO EM CASA: os três cartões da v1.4, na linguagem da primeira versão -->
+<section class="sec cards" id="paciente" aria-labelledby="pc-t">
+  <div class="wrap">
+  <p class="kicker"><i></i>Entre as consultas</p>
+  <h2 id="pc-t" class="h2 reveal">O cuidado continua em casa.</h2>
+  <div class="cards__grid">
+    <article class="card card--foto">
+      <img src="assets/img/lw/mariana.jpg" alt="Mariana sorrindo para o celular depois de uma corrida no parque">
+      <svg class="passaros" viewBox="0 0 400 200" aria-hidden="true"><path d="M0 6 q6-6 12 0 q6-6 12 0"/><path d="M0 6 q6-6 12 0 q6-6 12 0"/><path d="M0 6 q6-6 12 0 q6-6 12 0"/><path d="M0 6 q6-6 12 0 q6-6 12 0"/><path d="M0 6 q6-6 12 0 q6-6 12 0"/></svg>
+      <div class="card__txt"><h3>O treino vai junto.</h3><p>Apple Saúde e Health Connect levam passos, treinos e sono para a equipe. Ela escolhe o que compartilhar.</p></div>
+      <div class="chip-dado"><small>Passos hoje</small><b data-conta="8412">0</b></div>
+    </article>
+    <article class="card card--meio">
+      <div class="card__txt"><h3>O plano chega no app.</h3><p>Plano alimentar e série de exercícios assinados, com o treino de hoje marcado item por item.</p></div>
+      <div class="card__foto"><img src="assets/img/lw/prato.jpg" alt="O prato preparado pela nutricionista">
+        <div class="aviso" id="aviso"><span class="aviso__ic"><img src="assets/brand/primevita-simbolo.svg" alt=""></span><div><b>PrimeVita</b><small>Você tem uma nova atualização na PrimeVita.</small></div></div>
+      </div>
+    </article>
+    <article class="card card--azul">
+      <span class="card__selo"><img src="assets/brand/primevita-simbolo-fundo-escuro.svg" alt=""></span>
+      <div class="card__txt"><h3>Ela decide o que compartilhar.</h3><p>Três autorizações separadas. Recusar não bloqueia o atendimento, e cada escolha fica registrada.</p></div>
+      <ul class="toggles" id="toggles">
+        <li><button type="button" role="switch" aria-checked="false"><span>Gravar e transcrever a consulta</span><i class="tg" aria-hidden="true"></i></button></li>
+        <li><button type="button" role="switch" aria-checked="false"><span>A Amora ler exames e check-ins</span><i class="tg" aria-hidden="true"></i></button></li>
+        <li><button type="button" role="switch" aria-checked="false"><span>Compartilhar o prontuário com a equipe</span><i class="tg" aria-hidden="true"></i></button></li>
+      </ul>
+      <p class="card__lgpd">LGPD · trilha de auditoria · verificação em duas etapas</p>
+    </article>
+  </div>
+  </div>
+</section>
+
+<!-- A MARCA NO CENTRO, 4 PERFIS (Aerra) -->
+<section class="sec perfis" id="perfis" aria-labelledby="pf-t">
+  <div class="wrap">
+    <p class="kicker"><i></i>Para quem é</p>
+    <h2 id="pf-t" class="h2 reveal">Quatro olhares,<br>um só paciente.</h2>
+    <div class="perfis__grid">
+      <article class="perfil p1" data-p="0"><p class="perfil__n">01</p><h3>Médico</h3><p class="perfil__reg">CRM</p><p>Consultas, prontuário com a Amora, receitas, exames e retornos.</p></article>
+      <article class="perfil p2" data-p="1"><p class="perfil__n">02</p><h3>Nutricionista</h3><p class="perfil__reg">CRN</p><p>Planos alimentares a partir das condutas, restrições e objetivos.</p></article>
+      <div class="perfis__centro" aria-hidden="true">
+        <svg class="pulso" id="pulso" viewBox="0 0 600 200"><path class="pulso__base" d="M0 100 H90 L102 100 L110 72 L120 140 L132 44 L142 124 L150 100 H450 L462 100 L470 72 L480 140 L492 44 L502 124 L510 100 H600"/><path class="pulso__luz" d="M0 100 H90 L102 100 L110 72 L120 140 L132 44 L142 124 L150 100 H450 L462 100 L470 72 L480 140 L492 44 L502 124 L510 100 H600"/></svg>
+        <img class="perfis__simbolo" src="assets/brand/primevita-simbolo.svg" alt="">
+      </div>
+      <article class="perfil p3" data-p="2"><p class="perfil__n">03</p><h3>Educador físico</h3><p class="perfil__reg">CREF</p><p>Treinos que respeitam limitações e acompanham a evolução.</p></article>
+      <article class="perfil p4" data-p="3"><p class="perfil__n">04</p><h3>Paciente</h3><p class="perfil__reg">App PrimeVita</p><p>O plano integrado no celular, com check-in e o próximo atendimento.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTROS: os 4 tipos do sistema -->
+<section class="sec regs" aria-labelledby="rg-t">
+  <div class="wrap">
+    <p class="kicker"><i></i>Prescrições e condutas</p>
+    <h2 id="rg-t" class="h2 reveal">Tudo o que a equipe aplica,<br>registrado do mesmo jeito.</h2>
+    <ul class="regs__list">
+      <li class="reveal"><span class="regs__n">Conduta</span><p>Registre orientações e condutas aplicadas ao tratamento de um paciente.</p><span class="regs__ex">Acompanhamento pós-consulta · Carla Souza</span></li>
+      <li class="reveal"><span class="regs__n">Protocolo</span><p>Crie uma referência reutilizável para apoiar condutas, planos alimentares ou treinos.</p><span class="regs__ex">Manejo de hipertensão · Dr. Roberto Silva</span></li>
+      <li class="reveal"><span class="regs__n">Plano alimentar</span><p>Planos personalizados com base nas condutas, restrições e objetivos do paciente.</p><span class="regs__ex">Low FODMAP · Beatriz Lima</span></li>
+      <li class="reveal"><span class="regs__n">Treino</span><p>Planos de treino que consideram objetivos físicos, limitações e evolução.</p><span class="regs__ex">Hipertrofia fase 1 · Luciana Ferreira</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- INTEGRAÇÕES (Figma 5A–5D, 6A–6B) -->
+<section class="sec integ" id="integracoes" aria-labelledby="in-t">
+  <div class="wrap">
+    <p class="kicker"><i></i>Integrações</p>
+    <h2 id="in-t" class="h2 reveal">O que acontece fora do consultório<br>também chega ao prontuário.</h2>
+    <div class="integ__grid">
+      <div class="espia" id="espiaInteg" aria-hidden="true"><canvas width="432" height="500"></canvas></div>
+      <article class="integ__card reveal">
+        <p class="integ__tag">Apple Saúde · Health Connect</p>
+        <h3>Atividade do paciente</h3>
+        <p>O paciente escolhe o que compartilhar e pode desligar quando quiser. A equipe vê no prontuário o que foi importado.</p>
+        <ul class="metricas">
+          <li><small>Passos hoje</small><b data-conta="8412">0</b></li>
+          <li><small>Treinos na semana</small><b data-conta="3">0</b></li>
+          <li><small>FC média</small><b data-conta="72" data-suf=" bpm">0</b></li>
+          <li><small>Sono</small><b>6h40</b></li>
+        </ul>
+        <svg class="spark-line" viewBox="0 0 300 60" aria-hidden="true"><path d="M0 44 L30 40 L60 46 L90 30 L120 34 L150 22 L180 28 L210 16 L240 24 L270 12 L300 18"/></svg>
+      </article>
+      <article class="integ__card reveal">
+        <p class="integ__tag">Séries de exercícios</p>
+        <h3>Treino de hoje</h3>
+        <p>O educador físico monta a série com dias, séries, repetições e descanso. O paciente marca cada exercício e diz como foi.</p>
+        <ul class="treino" id="treino">
+          <li><button type="button" aria-pressed="true"></button><span>Agachamento livre</span><small>3 × 12 · 60 s</small></li>
+          <li><button type="button" aria-pressed="true"></button><span>Leg press</span><small>3 × 12 · 60 s</small></li>
+          <li><button type="button" aria-pressed="false"></button><span>Cadeira extensora</span><small>3 × 15 · 45 s</small></li>
+          <li><button type="button" aria-pressed="false"></button><span>Prancha</span><small>3 × 40 s</small></li>
+        </ul>
+        <div class="treino__bar"><i id="treinoBar"></i></div>
+      </article>
+      <article class="integ__card reveal">
+        <p class="integ__tag">Memed · ICP-Brasil</p>
+        <h3>Receita digital</h3>
+        <p>Receitas e pedidos de exame emitidos e assinados com certificado ICP-Brasil no próprio atendimento, entregues no app e por SMS.</p>
+        <div class="receita">
+          <div class="receita__h"><b>Receituário</b><em class="pill pill--ok" id="receitaEstado">Assinada</em></div>
+          <p>Hemograma completo · TSH · Vitamina D</p>
+          <div class="receita__f"><svg class="qr" viewBox="0 0 21 21" aria-hidden="true"><path d="M1 1h6v6H1zM14 1h6v6h-6zM1 14h6v6H1zM9 1h2v2H9zM9 5h3v2H9zM12 9h2v3h-2zM9 9h2v2H9zM15 9h2v2h-2zM18 9h2v4h-2zM9 13h2v2H9zM12 14h3v2h-3zM16 15h2v2h-2zM9 17h2v3H9zM13 18h2v2h-2zM18 18h2v2h-2z"/></svg><small>Código de validação<br><b>PV-7Q4K-29XM</b></small></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PLANOS (Figma 11A) -->
+<section class="sec planos" id="planos" aria-labelledby="pl-t">
+  <div class="wrap">
+    <div class="planos__top">
+      <div>
+        <p class="kicker"><i></i>Planos</p>
+        <h2 id="pl-t" class="h2 reveal">Do consultório solo<br>à equipe inteira.</h2>
+      </div>
+      <p class="planos__an reveal"><span class="pill pill--ok">Anual · economize 20%</span>Valores por mês no plano anual.</p>
+    </div>
+    <div class="planos__grid">
+      <div class="espia" id="espiaPlanos" aria-hidden="true"><canvas width="432" height="500"></canvas></div>
+      <article class="plano reveal"><h3>Solo Nutricionista</h3><p class="plano__preco"><small>R$</small>127<span>/mês</span></p><p class="plano__qtd">1 profissional</p>
+        <ul><li>Atendimento com a Amora</li><li>App do paciente</li><li>Receita digital pela Memed</li></ul></article>
+      <article class="plano plano--dest reveal"><h3>Solo Médico</h3><p class="plano__preco"><small>R$</small>197<span>/mês</span></p><p class="plano__qtd">1 profissional</p>
+        <ul><li>Atendimento com a Amora</li><li>App do paciente</li><li>Receita digital pela Memed</li></ul></article>
+      <article class="plano reveal"><h3>Consultório <em class="pill pill--ok2">Para equipes</em></h3><p class="plano__preco"><small>R$</small>397<span>/mês</span></p><p class="plano__qtd">3 profissionais + 1 adicional<br>Implantação R$ 497</p>
+        <ul><li>Atendimento com a Amora</li><li>App do paciente</li><li>Receita digital pela Memed</li><li>Gestão de equipe</li></ul></article>
+    </div>
+    <ul class="planos__notas reveal">
+      <li><span class="spark"></span>Créditos da Amora inclusos todo mês. Pacote adicional R$ 249/mês.</li>
+      <li>Cartão em até 12x sem juros · Pix com 5% de desconto no plano anual.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- EQUIPE: documentos e créditos -->
+<section class="sec equipe" id="equipe" aria-labelledby="eq-t">
+  <div class="wrap equipe__grid">
+    <div>
+      <p class="kicker"><i></i>Gestão de equipe</p>
+      <h2 id="eq-t" class="h2 reveal">Cada registro profissional<br>em dia, sem planilha.</h2>
+      <p class="lead reveal">Convide médicos, nutricionistas e educadores físicos por um link que vale 72 horas, defina o que cada um vê e saiba antes quando um CRM, CRN ou CREF vai vencer.</p>
+      <div class="creditos reveal"><div class="creditos__h"><span>Créditos da Amora usados</span><b data-conta="62" data-suf="%">0</b></div><div class="creditos__bar"><i id="creditosBar"></i></div></div>
+    </div>
+    <div class="casa casa--docs"><div class="espia espia--curta" id="espiaEquipe" aria-hidden="true"><canvas width="432" height="380"></canvas></div>
+    <ul class="docs reveal" aria-label="Exemplo da lista de equipe">
+      <li><span class="av">RS</span><div><b>Dr. Roberto Silva</b><small>Médico · CRM 22110-SP</small></div><time>19/08/2027</time><em class="pill pill--ok">Válido</em></li>
+      <li><span class="av">JP</span><div><b>Dra. Juliana Prado</b><small>Nutricionista · CRN 55210-SP</small></div><time>14/01/2027</time><em class="pill pill--aten">Vencendo</em></li>
+      <li><span class="av">BT</span><div><b>Bruno Teixeira</b><small>Educador físico · CREF 98765-SP</small></div><time>31/10/2026</time><em class="pill pill--erro">Vencido</em></li>
+      <li><span class="av">RO</span><div><b>Dr. Rafael Oliveira</b><small>Médico · CRM 67890-SP</small></div><time>09/03/2027</time><em class="pill pill--ok">Válido</em></li>
+      <li><span class="av">FD</span><div><b>Fernanda Dias</b><small>Educador físico · CREF 44556-SP</small></div><time>17/06/2027</time><em class="pill pill--ok">Válido</em></li>
+    </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SEGURANÇA (dado de saúde) -->
+<section class="sec seg" id="seguranca" aria-labelledby="sg-t">
+  <div class="wrap">
+    <p class="kicker kicker--claro"><i></i>Segurança e LGPD</p>
+    <h2 id="sg-t" class="h2 h2--claro reveal">Dado de saúde tratado<br>como dado de saúde.</h2>
+    <ul class="seg__grid">
+      <li class="reveal"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/><circle cx="9" cy="7" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="9" cy="17" r="1.6"/></svg><h3>Consentimento em três partes</h3><p>O paciente autoriza em separado: gravar a consulta, a Amora ler seus dados e compartilhar o prontuário. Recusar não bloqueia o atendimento.</p></li>
+      <li class="reveal"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.2"/><path d="M3 20c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5M15 15.5c2.6-.4 4.6 1.2 5 4.5"/></svg><h3>Menores de idade</h3><p>Para menores de 18 anos, o responsável informa nome, CPF e parentesco e dá o aceite pelo app (LGPD, art. 14).</p></li>
+      <li class="reveal"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M9.5 12l2 2 3.5-4"/></svg><h3>Verificação em duas etapas</h3><p>Obrigatória para quem acessa prontuário e para o admin, com códigos de recuperação e dispositivos confiáveis.</p></li>
+      <li class="reveal"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg><h3>Notificações sem dado clínico</h3><p>Push, e-mail e WhatsApp dizem só “Você tem uma nova atualização na PrimeVita”.</p></li>
+      <li class="reveal"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>Trilha de auditoria</h3><p>Todo aceite, convite, revogação e mudança de verificação fica registrado com data, hora, autor e origem. Ninguém apaga.</p></li>
+      <li class="reveal"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg><h3>Convites e sessões que expiram</h3><p>Convite de profissional vale 72 h e o do paciente, 7 dias. Nenhuma senha vai por e-mail. A sessão fecha após 30 min sem uso.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- FINAL: foto + formulário em vidro (Aerra) -->
+<section class="final" id="contato" aria-labelledby="fn-t">
+  <img class="final__img" src="assets/img/hero-equipe.jpg" alt="">
+  <div class="final__veu"></div>
+  <div class="final__in">
+    <h2 id="fn-t" class="final__t reveal">Entre no beta<br>da PrimeVita.</h2>
+    <form class="vidro reveal" id="form" novalidate>
+      <p class="vidro__p">Vamos abrir a PrimeVita primeiro para um grupo de 3 a 5 clínicas, num beta fechado. Deixe seus dados para entrar na lista de espera.</p>
+      <div class="vidro__campos">
+        <label><span>Nome</span><input name="nome" required autocomplete="name"></label>
+        <label><span>Clínica</span><input name="clinica" required autocomplete="organization"></label>
+        <label><span>E-mail</span><input name="email" type="email" required autocomplete="email"></label>
+        <label><span>Sua área</span><select name="area" required><option value="">Escolha</option><option>Médico</option><option>Nutricionista</option><option>Educador físico</option><option>Gestor de clínica</option></select></label>
+      </div>
+      <button class="cta cta--dark vidro__btn" type="submit">Entrar na lista do beta <span class="cta__arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></button>
+      <p class="vidro__ok" id="formOk" role="status" hidden>Você está na lista. Avisamos assim que houver uma vaga no beta.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap rodape__in">
+    <img src="assets/brand/primevita-logo-fundo-escuro.svg" alt="PrimeVita Medical Technology">
+    <nav aria-label="Rodapé"><a href="#plataforma">Plataforma</a><a href="#amora">Amora</a><a href="#integracoes">Integrações</a><a href="#planos">Planos</a><a href="#seguranca">Segurança</a><a href="#contato">Contato</a></nav>
+    <p>© 2026 PrimeVita · Medical Technology</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>
